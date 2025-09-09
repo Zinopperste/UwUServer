@@ -1,0 +1,47 @@
+.navbar {
+    position: fixed; 
+    top: 0;
+    height: 50px;
+    width: 100%;
+    background-color: #0F0F10;
+    padding: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* corregido */
+    display: flex;
+    align-items: center; /* corregido */
+}
+.modal-add {
+    cursor: pointer;
+    display: block;
+    position: absolute;
+    right: 140px;
+    top: 14px;
+}
+
+.add-icon {
+    color: white;
+}
+
+.search-icon {
+    color: white;
+    margin-left: auto;
+    cursor: pointer;
+    display: block;
+    position: absolute;
+    right: 100px;
+    top: 20px;
+}
+
+.user-icon {
+    color: white;
+    margin-left: auto;
+    cursor: pointer;
+    display: block;
+    position: absolute;
+    right: 40px;
+    top: 20px;
+}
+
+.logo {
+    height: 35px;
+    cursor: pointer;
+}
